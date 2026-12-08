@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#274f49" />
+  <meta name="description" content="O Segredo do Vale da Luz — uma aventura cheia de descobertas!" />
+  <title>O Segredo do Vale da Luz</title>
+  <link rel="icon" href="assets/interface/home.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main id="app" class="app-shell">
+    <div class="game-frame">
+      <canvas id="game-canvas" width="960" height="600" aria-label="Mundo do jogo O Segredo do Vale da Luz"></canvas>
+      <div class="canvas-vignette" aria-hidden="true"></div>
+      <header id="game-hud" class="game-hud is-hidden">
+        <button id="home-button" class="icon-button home-button" aria-label="Voltar ao início" title="Início"><img src="assets/interface/home.svg" alt="" /></button>
+        <div class="hud-title"><span id="region-name">A Floresta das Luzes</span><small id="objective-text">Encontre as lanternas apagadas.</small></div>
+        <div class="hud-right"><div class="fragment-counter" aria-label="Fragmentos encontrados"><span class="fragment-gem"></span><b id="fragment-count">0/5</b></div><button id="pause-button" class="icon-button" aria-label="Pausar jogo" title="Pausar"><span class="pause-mark">Ⅱ</span></button></div>
+      </header>
+      <div id="hint-pill" class="hint-pill is-hidden" aria-live="polite"></div>
+      <div id="touch-controls" class="touch-controls is-hidden" aria-label="Controles de toque">
+        <div class="dpad" aria-label="Movimentação"><button data-dir="up" aria-label="Andar para cima">▲</button><div><button data-dir="left" aria-label="Andar para a esquerda">◀</button><button data-dir="down" aria-label="Andar para baixo">▼</button><button data-dir="right" aria-label="Andar para a direita">▶</button></div></div>
+        <button id="touch-interact" class="interact-button">INTERAGIR</button>
+      </div>
+      <section id="screen-layer" class="screen-layer" aria-live="polite">
+        <div id="menu-screen" class="menu-screen screen-card">
+          <div class="menu-topline"><span class="tiny-leaf">✦</span> UMA AVENTURA PARA DESCOBRIR <span class="tiny-leaf">✦</span></div>
+          <h1>O SEGREDO DO<br/><em>VALE DA LUZ</em></h1>
+          <p class="subtitle">Uma aventura cheia de descobertas!</p>
+          <div class="menu-characters" aria-hidden="true"><img class="menu-hero" src="assets/characters/protagonist-front.svg" alt=""/><img class="menu-firefly" src="assets/characters/piril.svg" alt=""/></div>
+          <button id="start-button" class="primary-button">INICIAR <span>➜</span></button>
+          <div class="secondary-actions"><button id="explanation-button" class="secondary-button">EXPLICAÇÃO</button><button id="credits-button" class="secondary-button">CRÉDITOS</button></div>
+          <button id="audio-button" class="settings-button audio-menu-button" aria-label="Ativar ou desativar áudio" title="Som">♫</button><button id="settings-button" class="settings-button" aria-label="Configurações">⚙</button>
+          <p class="menu-footnote">Explore com calma. Toda descoberta importa!</p>
+        </div>
+        <div id="page-screen" class="page-screen screen-card is-hidden"></div>
+      </section>
+      <div id="modal-layer" class="modal-layer is-hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div id="modal-card" class="modal-card"></div></div>
+      <div id="toast" class="toast is-hidden" aria-live="polite"></div>
+    </div>
+    <footer class="site-footer"><span>O Segredo do Vale da Luz</span><span>Feito para explorar, aprender e compartilhar.</span></footer>
+  </main>
+  <script defer src="js/app.bundle.js"></script>
+</body>
+</html>

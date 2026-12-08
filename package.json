@@ -1,0 +1,10 @@
+{
+  "name": "o-segredo-do-vale-da-luz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/logic-smoke.mjs",
+    "build:bundle": "python tools/build_bundle.py"
+  }
+}
